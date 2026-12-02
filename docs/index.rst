@@ -41,7 +41,7 @@ This documentation uses the `Diátaxis documentation structure <https://diataxis
 
 - The :ref:`Tutorial <tutorial_index>` takes you step-by-step through a basic deployment of the Pollen charm.
 - :ref:`How-to guides <how_to_index>` assume you have basic familiarity with the Pollen charm. Learn more about setting up, using, maintaining, and contributing to this charm.
-- :ref:`Reference <reference_index>` provides a guide to actions, configurations, relations, and other technical details.
+- :ref:`Reference <reference_index>` provides a guide to charm architecture technical details.
 - :ref:`Explanation <explanation_index>` includes topic overviews, background and context and detailed discussion.
 
 Contributing to this documentation

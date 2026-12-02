@@ -34,6 +34,11 @@ should have at least 4 CPU cores, 8 GB of RAM, and 50 GB of disk space.
 
         multipass launch 24.04 --name charm-tutorial-vm --cpus 4 --memory 8G --disk 50G
 
+    To be able to work inside the Multipass VM, log in with the following command:
+
+    .. code-block:: bash
+
+        multipass shell charm-tutorial-vm
 
 This tutorial requires the following software to be installed on your working station
 (either locally or in the Multipass VM):
@@ -62,17 +67,6 @@ If Concierge did not perform the bootstrap, run:
 .. code-block::
 
     juju bootstrap lxd tutorial-controller
-
-
-To be able to work inside the Multipass VM, log in with the following command:
-
-.. code-block:: bash
-
-    multipass shell charm-tutorial-vm 
-
-.. note::
-
-    If you're working locally, you don't need to do this step.
 
 .. SPREAD SKIP END
 

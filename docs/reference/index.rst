@@ -1,5 +1,5 @@
 .. meta::
-   :description: Technical reference documentation for the Pollen charm, including actions, configurations, and architecture.
+   :description: Technical reference documentation for the Pollen charm.
 
 .. _reference_index:
 
