@@ -14,3 +14,4 @@ This section contains technical details and information about the Pollen charm.
 
     Charm architecture <charm-architecture>
     Deploy inside an air-gapped environment <external-access>
+    Relation endpoints <relation-endpoints>
