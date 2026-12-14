@@ -30,9 +30,7 @@ In this documentation
     * - Get started
       - :ref:`Guided tutorial <tutorial_index>`
     * - Operations
-      - :doc:`Integrate with COS <how-to/relate-to-cos>` | :doc:`Upgrade <how-to/upgrade>`
-    * - Integrations
-      - :ref:`Relation endpoints <reference_relation_endpoints>`
+      - :doc:`Integrate with COS <how-to/relate-to-cos>` | :ref:`Relation endpoints <reference_relation_endpoints>` | :doc:`Upgrade <how-to/upgrade>` 
     * - Design
       - :doc:`Architecture <reference/charm-architecture>` | :ref:`Pollen protocol <explanation_pollen_protocol>`
 
